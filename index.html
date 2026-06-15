@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Забьёмся — тату-студия в Воронеже | Кольцовская, 25</title>
+  <meta name="description" content="Тату-студия «Забьёмся» в Воронеже на Кольцовской, 25. Татуировки любой сложности, эскизы, коррекция, камуфляж шрамов. Работаем круглосуточно. Рейтинг 4.5★" />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Забьёмся — тату-студия в Воронеже" />
+  <meta property="og:description" content="Татуировки любой сложности, эскизы, коррекция, камуфляж шрамов. Круглосуточно. Кольцовская, 25." />
+  <meta property="og:locale" content="ru_RU" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Header / Nav ===== -->
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="nav__logo">
+        ЗАБЬЁМСЯ<span class="nav__logo-dot">.</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__checkbox" hidden />
+      <label for="nav-toggle" class="nav__burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav__list">
+        <li><a href="#about" class="nav__link">О студии</a></li>
+        <li><a href="#services" class="nav__link">Услуги</a></li>
+        <li><a href="#gallery" class="nav__link">Работы</a></li>
+        <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+        <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        <li><a href="tel:+79932947199" class="nav__phone">+7 993 294-71-99</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__noise" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="hero__eyebrow reveal">Тату-студия · Воронеж · 24/7</p>
+        <h1 class="hero__title reveal">
+          Оставим след,<br />который захочется <span class="accent">носить</span>
+        </h1>
+        <p class="hero__lead reveal">
+          Татуировки любой сложности, авторские эскизы, коррекция и камуфляж шрамов.
+          Стерильно, аккуратно и с уважением к твоей идее.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#contacts" class="btn btn--primary">Записаться</a>
+          <a href="#gallery" class="btn btn--ghost">Смотреть работы</a>
+        </div>
+        <dl class="hero__stats reveal">
+          <div class="hero__stat">
+            <dt>4.5★</dt><dd>рейтинг на Яндекс.Картах</dd>
+          </div>
+          <div class="hero__stat">
+            <dt>24/7</dt><dd>работаем круглосуточно</dd>
+          </div>
+          <div class="hero__stat">
+            <dt>100%</dt><dd>стерильные материалы</dd>
+          </div>
+        </dl>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Листать вниз">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__text">
+          <p class="section__eyebrow reveal">О студии</p>
+          <h2 class="section__title reveal">Место, где идея превращается в линию</h2>
+          <p class="about__lead reveal">
+            «Забьёмся» — это уютная студия в центре Воронежа на Кольцовской. Здесь нет
+            конвейера: каждый сеанс — это разговор о твоей задумке, точный эскиз и
+            работа без спешки.
+          </p>
+          <p class="reveal">
+            Делаем как первую маленькую татуировку, так и большие проекты. Поможем
+            перекрыть или поправить старую работу, замаскировать шрамы и подобрать
+            стиль, который будет радовать годами.
+          </p>
+          <ul class="about__points">
+            <li class="reveal">Предварительная запись и индивидуальный подход</li>
+            <li class="reveal">Wi-Fi, коворкинг и комфортная атмосфера</li>
+            <li class="reveal">Опция «только для женщин» по запросу</li>
+            <li class="reveal">Подарочные сертификаты и акции</li>
+          </ul>
+        </div>
+        <div class="about__card reveal">
+          <div class="about__card-inner">
+            <span class="about__card-label">Адрес студии</span>
+            <p class="about__card-value">Воронеж,<br />ул. Кольцовская, 25</p>
+            <span class="about__card-label">Режим работы</span>
+            <p class="about__card-value">Круглосуточно</p>
+            <span class="about__card-label">Телефон</span>
+            <a href="tel:+79932947199" class="about__card-value about__card-link">+7 993 294-71-99</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <p class="section__eyebrow reveal">Что мы делаем</p>
+        <h2 class="section__title reveal">Услуги</h2>
+        <div class="services">
+          <article class="service reveal">
+            <span class="service__num">01</span>
+            <h3 class="service__title">Татуировки</h3>
+            <p class="service__desc">Любой стиль и сложность — от минимализма до больших проектов. Подбираем технику под твою идею.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">02</span>
+            <h3 class="service__title">Эскизы и рисунки</h3>
+            <p class="service__desc">Авторские эскизы под твою историю. Согласуем каждую деталь до начала сеанса.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">03</span>
+            <h3 class="service__title">Коррекция</h3>
+            <p class="service__desc">Освежим или перекроем старую татуировку, исправим геометрию и цвет.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">04</span>
+            <h3 class="service__title">Камуфляж шрамов</h3>
+            <p class="service__desc">Деликатно замаскируем рубцы и следы — вернём коже ровный вид.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">05</span>
+            <h3 class="service__title">Подарочные сертификаты</h3>
+            <p class="service__desc">Отличный подарок для тех, кто давно собирался. Номинал — на ваш выбор.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">06</span>
+            <h3 class="service__title">Только для женщин</h3>
+            <p class="service__desc">По запросу организуем сеанс в комфортной обстановке «for women only».</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <p class="section__eyebrow reveal">Портфолио</p>
+        <h2 class="section__title reveal">Наши работы</h2>
+        <p class="gallery__hint reveal">Свежие работы и атмосферу студии смотри в соцсетях — обновляем почти каждый день.</p>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--tall reveal" style="--h: 1">
+            <span class="gallery__ph">Графика</span>
+          </figure>
+          <figure class="gallery__item reveal" style="--h: 2">
+            <span class="gallery__ph">Минимализм</span>
+          </figure>
+          <figure class="gallery__item reveal" style="--h: 3">
+            <span class="gallery__ph">Чёрно-белое</span>
+          </figure>
+          <figure class="gallery__item gallery__item--wide reveal" style="--h: 4">
+            <span class="gallery__ph">Леттеринг</span>
+          </figure>
+          <figure class="gallery__item reveal" style="--h: 5">
+            <span class="gallery__ph">Орнамент</span>
+          </figure>
+          <figure class="gallery__item gallery__item--tall reveal" style="--h: 6">
+            <span class="gallery__ph">Реализм</span>
+          </figure>
+        </div>
+        <div class="gallery__cta reveal">
+          <a href="https://vk.com/tattoozabyomsya" target="_blank" rel="noopener" class="btn btn--ghost">Портфолио ВКонтакте</a>
+          <a href="https://t.me/zabeymsy" target="_blank" rel="noopener" class="btn btn--ghost">Telegram-канал</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Reviews ===== -->
+    <section class="section section--alt" id="reviews">
+      <div class="container">
+        <p class="section__eyebrow reveal">Отзывы</p>
+        <h2 class="section__title reveal">Что говорят гости</h2>
+        <div class="reviews">
+          <blockquote class="review reveal">
+            <p>«Сделали всё очень аккуратно и тонко. Денис — мастер своего дела, чувствуется опыт в каждой линии.»</p>
+            <footer>— Гость студии</footer>
+          </blockquote>
+          <blockquote class="review reveal">
+            <p>«Комфортная атмосфера, всё стерильно. Объяснили каждый шаг, итог превзошёл ожидания.»</p>
+            <footer>— Гость студии</footer>
+          </blockquote>
+          <blockquote class="review reveal">
+            <p>«Мастер своего дела! Пришла с сырой идеей — ушла с татуировкой, которую обожаю.»</p>
+            <footer>— Гость студии</footer>
+          </blockquote>
+        </div>
+        <p class="reviews__rating reveal">
+          <strong>4.5 ★</strong> · 11 отзывов на Яндекс.Картах
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Contacts ===== -->
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info">
+          <p class="section__eyebrow reveal">Контакты</p>
+          <h2 class="section__title reveal">Запишись на сеанс</h2>
+          <p class="contacts__lead reveal">
+            Напиши нам в мессенджер с описанием идеи или позвони — подберём время и
+            мастера. Консультация бесплатна.
+          </p>
+          <ul class="contacts__list">
+            <li class="reveal">
+              <span class="contacts__label">Адрес</span>
+              <span>Воронеж, ул. Кольцовская, 25</span>
+            </li>
+            <li class="reveal">
+              <span class="contacts__label">Телефон</span>
+              <a href="tel:+79932947199">+7 993 294-71-99</a>
+            </li>
+            <li class="reveal">
+              <span class="contacts__label">Режим</span>
+              <span>Круглосуточно, 24/7</span>
+            </li>
+          </ul>
+          <div class="contacts__socials reveal">
+            <a href="tel:+79932947199" class="btn btn--primary">Позвонить</a>
+            <a href="https://t.me/zabeymsy" target="_blank" rel="noopener" class="btn btn--ghost">Telegram</a>
+            <a href="https://vk.com/tattoozabyomsya" target="_blank" rel="noopener" class="btn btn--ghost">ВКонтакте</a>
+          </div>
+        </div>
+        <div class="contacts__map reveal">
+          <iframe
+            title="Карта — Кольцовская 25, Воронеж"
+            src="https://yandex.ru/map-widget/v1/?ll=39.200%2C51.667&z=16&text=%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2025"
+            loading="lazy"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        ЗАБЬЁМСЯ<span class="nav__logo-dot">.</span>
+        <p>Тату-студия в Воронеже</p>
+      </div>
+      <div class="footer__links">
+        <a href="https://vk.com/tattoozabyomsya" target="_blank" rel="noopener">ВКонтакте</a>
+        <a href="https://t.me/zabeymsy" target="_blank" rel="noopener">Telegram</a>
+        <a href="tel:+79932947199">+7 993 294-71-99</a>
+      </div>
+    </div>
+    <p class="footer__copy container">© 2026 Забьёмся · Воронеж, Кольцовская, 25</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
